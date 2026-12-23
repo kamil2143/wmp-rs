@@ -68,6 +68,20 @@ Screenshots will be added as the interface is finalized.
 
 The runtime libraries are separate from the Rust crates. Make sure you have the appropriate Windows x64 builds and comply with the licenses that apply to the binaries you distribute.
 
+## Quick Installation
+
+Latest release: v0.1.0
+1. Open the Releases page.
+2. Download WMP-RS-Setup-0.1.0.exe.
+3. Run the installer and follow the instructions.
+4. Launch WMP-RS from the Start Menu or Desktop.
+
+That's it. No Rust toolchain, Cargo or separate FFmpeg installation required.
+
+System: Windows 10/11 (64-bit).
+
+
+
 ## Build from source
 
 1. Install the [Rust toolchain](https://www.rust-lang.org/tools/install) with the stable MSVC toolchain.
