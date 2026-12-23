@@ -1,0 +1,14 @@
+/target/
+/libs/
+*.zip
+*.sha256
+**/*.rs.bk
+*.pdb
+*.dll
+*.exe
+*.lib
+*.a
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
