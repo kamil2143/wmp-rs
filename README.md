@@ -48,15 +48,30 @@ Supported library file extensions currently include: MP3, FLAC, WAV, OGG, M4A, A
 | [windows-rs](https://github.com/microsoft/windows-rs) | Windows API integration |
 | [rfd](https://github.com/PolyMeilex/rfd) | Native file dialogs |
 
+## AI-Powered Development
+
+WMP-RS was built entirely using **free AI-powered development tools**, with no manually written application code.
+
+**Tools used:**
+- **Google Antigravity** – primary development environment.
+- **OpenAI Codex** – code generation and implementation.
+- **Google Gemini** – improvements and refinements.
+- **ChatGPT** – debugging, troubleshooting and further refinements.
+
+My role was to oversee the entire development process, guide implementation, evaluate results and test the application.
+
+**Built with AI. Directed, tested and supervised by a human.**
+
 ## Screenshots
-
-Screenshots will be added as the interface is finalized.
-
-<!-- Add screenshots to an `assets/screenshots/` directory and replace this note, for example:
-<p align="center">
-  <img src="assets/screenshots/library.png" alt="WMP-RS library" width="800" />
-</p>
--->
+### Video Playback
+Smooth video playback powered by the mpv media engine.
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/f6bd2407-0172-40d4-9df1-822514f9db59" />
+### Music Playback
+A clean playback experience with album artwork and intuitive controls.
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/a7b4a59e-5d8b-49aa-85d8-4c536c13a7dd" />
+### Video Editor
+An integrated editing workspace with timeline-based media management.
+<img width="1919" height="1035" alt="image" src="https://github.com/user-attachments/assets/30ca8a05-7859-4018-a530-beadc1297ee2" />
 
 ## Requirements
 
