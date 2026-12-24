@@ -52,15 +52,21 @@ Supported library file extensions currently include: MP3, FLAC, WAV, OGG, M4A, A
 
 WMP-RS was built entirely using **free AI-powered development tools**, with no manually written application code.
 
-**Tools used:**
-- **Google Antigravity** – primary development environment.
-- **OpenAI Codex** – code generation and implementation.
-- **Google Gemini** – improvements and refinements.
-- **ChatGPT** – debugging, troubleshooting and further refinements.
+<div align="center">
+
+| Google Antigravity | OpenAI Codex | Google Gemini | ChatGPT |
+|:---:|:---:|:---:|:---:|
+| Development environment | Code generation | Improvements | Debugging |
+
+</div>
 
 My role was to oversee the entire development process, guide implementation, evaluate results and test the application.
 
+<div align="center">
+
 **Built with AI. Directed, tested and supervised by a human.**
+
+</div>
 
 ## Screenshots
 ### Video Playback
@@ -139,7 +145,6 @@ The build script copies `mpv-2.dll` and the FFmpeg executables next to the compi
 WMP-RS is still evolving. In particular:
 
 - Windows System Media Transport Controls (media keys / system media flyout integration) are not implemented yet.
-- There is no installer, automatic updater or file-association registration at this stage.
 - Runtime behavior and export workflows still need broader testing across different Windows systems and media files.
 - The project has not yet been presented as a stable, production-ready release.
 
