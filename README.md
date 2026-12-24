@@ -65,7 +65,7 @@ My role was to oversee the entire development process, guide implementation, eva
 ## Screenshots
 ### Video Playback
 Smooth video playback powered by the mpv media engine.
-<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/f6bd2407-0172-40d4-9df1-822514f9db59" />
+<img width="1919" height="1035" alt="image" src="https://github.com/user-attachments/assets/bd2bc7f6-1cdf-49ff-bb5e-0f682bc7cb60" />
 ### Music Playback
 A clean playback experience with album artwork and intuitive controls.
 <img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/a7b4a59e-5d8b-49aa-85d8-4c536c13a7dd" />
