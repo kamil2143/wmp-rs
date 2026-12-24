@@ -85,17 +85,16 @@ The runtime libraries are separate from the Rust crates. Make sure you have the 
 
 ## Quick Installation
 
-Latest release: v0.1.0
-1. Open the Releases page.
-2. Download WMP-RS-Setup-0.1.0.exe.
+Latest release: [v0.1.0](https://github.com/kamil2143/wmp-rs/releases/latest)
+
+1. Open the [Releases page](https://github.com/kamil2143/wmp-rs/releases).
+2. Download `WMP-RS-Setup-0.1.0.exe`.
 3. Run the installer and follow the instructions.
 4. Launch WMP-RS from the Start Menu or Desktop.
 
 That's it. No Rust toolchain, Cargo or separate FFmpeg installation required.
 
 System: Windows 10/11 (64-bit).
-
-
 
 ## Build from source
 
